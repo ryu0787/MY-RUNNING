@@ -3,20 +3,30 @@
 <html lang="ja">
 <head>
     <meta charset="UTF-8">
-    <title>Runinng homepage</title>
+    <title>Running homepage</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
-        <nav>
-            <a href="">DASHBOARD</a>
-            <a href="">ACTIVITY</a>
-            <a href="">ADD RUN</a>
+         <div class="logo-box">
+            <img src="runner logo.png" class="logo">
+            <p class="logo-moji">RUNNING</p>
+        </div>
+
+        <nav class="nav-menu">
+            <a href="#dashboard">DASHBOARD</a>
+            <span>/</span>
+            <a href="#running-content">RUNNING CONTENT</a>
+            <span>/</span>
+            <a href="#bottom">BOTTOM</a>
+            
         </nav>
     </header>
     <main>
         <section>
-            <h1>RUNNING SITE</h1>
+            
+            <h1 class="title" id="dashboard">RUNNING SITE</h1>
+            <hr class="short-line">
             <h2>ABOUT RUNNING</h2>
             <p>ランニングの魅力を発信するサイトです</p>
             <img src="running image.webp" alt="" class="running-image">
@@ -24,7 +34,7 @@
             
         </section>
         <section>
-            <h1>RUNNING CONTENT</h1>
+            <h1 id="running-content">RUNNING CONTENT</h1>
             <h2>RUNNING DATA</h2>
              <p>走行距離やペースを管理</p>
             <h2>TRAINING</h2>
@@ -35,7 +45,7 @@
     </main>
 
 </body>
-<footer>
+<footer id="bottom">
     <ul>
         <li>RUNNING SITE</li>
         <li>ABOUT</li>
