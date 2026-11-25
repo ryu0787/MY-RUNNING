@@ -17,13 +17,13 @@ header span{
 }
 
 .nav-menu a:hover{
-    color: rgb(56, 232, 56);
+    color: #71d111;
 }
 
 
 body{
     background-color: black;
-    color: rgb(113, 209, 17);
+    color: #71d111;
 }
 
 
@@ -62,11 +62,18 @@ main section{
 }
 
 .title{
-    border-top: 5px solid rgb(21, 212, 62);
+    border-top: 5px solid #71d111;
     margin-bottom: -10px;
 }
 
 .short-line{
     width:250px
 
+}
+
+.running-image{
+    width: 50%;
+    height: auto;
+    border:4px solid #71d111;
+    border-radius:  10px;
 }
