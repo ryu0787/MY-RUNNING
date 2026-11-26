@@ -2,6 +2,7 @@ header{
     display: flex; justify-content: space-between;
     align-items: center;
     gap: 30px;
+    background-color: gray;
 }
 
 header span{
@@ -44,14 +45,13 @@ body{
     object-fit:cover ;
     
     
+    
 }
 
 .logo-moji{
     margin:0 0 0 0;
     font-size: 50px;
     display: flex;
-    border: 5px solid rgb(114, 136, 148);
-    border-radius: 10px;
     
 }
 
@@ -76,4 +76,76 @@ main section{
     height: auto;
     border:4px solid #71d111;
     border-radius:  10px;
+}
+
+.my-goal-section{
+    width:500px;
+    border:2px solid #71d111;
+    margin:30px auto;
+}
+
+.training-record-section{
+     width:500px;
+    border:2px solid #71d111;
+    margin:30px auto;
+}
+
+
+
+
+
+.best-section{
+    width:500px;
+    border:2px solid #71d111;
+    margin:30px auto;
+}
+
+
+
+
+.best-box {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.best-card {
+    border: 1px solid #71d111;
+    border-radius: 100px;
+    padding: 10px 20px;
+}
+
+.record-card {
+    border:1px solid #71d111;
+    border-radius: 10px;
+    padding:15px;
+    width:500px;
+
+}
+
+.record-class{
+    display:flex;
+    gap:20px;
+    margin:10px;
+    min-width: 0;
+}
+
+.footer{
+    border-top: 2px solid #71d111;
+    margin-top: 100px;
+    justify-content: center;
+    display: flex;
+    gap:20px;
+    background-color: gray;
+    
+}
+
+.footer a {
+    color:white;
+}
+
+.footer p {
+    color:white;
+    position: relative;
+    top:-15px;
 }
